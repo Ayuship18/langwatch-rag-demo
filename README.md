@@ -187,8 +187,17 @@ statistically rigorous benchmark.
 
 The RAG pipeline traces two spans per query in LangWatch: a `rag` span for
 retrieval (question, retrieved chunks, similarity scores) and an `llm` span
-for generation (full prompt, model, output). See `screenshots/README.md` for
-what to capture once you've run the app with a real API key.
+for generation (full prompt, model, output).
+
+**Streamlit chat UI**, with the retrieval debug panel showing which
+knowledge-base articles were retrieved and their similarity scores:
+
+![Streamlit chat UI](screenshots/streamlit-app.png)
+
+**LangWatch Trace Explorer**, showing real queries against this app —
+duration, token count, and model used per request:
+
+![LangWatch trace explorer](screenshots/langwatch-traces.png)
 
 ## Known limitations & future improvements
 
