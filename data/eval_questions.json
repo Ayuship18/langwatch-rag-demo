@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Can I ship a dragon egg with a regular owl?",
+    "expected_answer": "No, dragon eggs cannot be shipped with standard owls. They must go in a certified fireproof crate via Express Broomstick Courier, and a Fragile Magical Cargo fee applies."
+  },
+  {
+    "question": "My parcel arrived three days late, can I get my money back?",
+    "expected_answer": "Yes, a parcel delayed more than 3 business days past its estimated delivery date qualifies for a full refund of shipping costs, as long as you submit the request within 30 days with your tracking number."
+  },
+  {
+    "question": "How much does insurance cost and what does it cover?",
+    "expected_answer": "Magical Cargo Insurance costs 2% of the declared item value, with a minimum premium of 3 galleons, and it covers the full replacement value if the item is lost, damaged, or cursed in transit."
+  },
+  {
+    "question": "My delivery owl never showed up, what should I do?",
+    "expected_answer": "You should file a Lost Owl Report through the support portal so a Tracking Falcon can search the owl's last known route; most lost owls are recovered within 24 hours."
+  },
+  {
+    "question": "Can I send a cursed object internationally?",
+    "expected_answer": "Cursed objects cannot be shipped without a Ministry-issued containment permit, and this is a prohibited item without one, regardless of destination."
+  },
+  {
+    "question": "What is the highest membership tier and what does it include?",
+    "expected_answer": "The highest tier is Gold Phoenix at 25 galleons per month, which includes 20% off all shipping, free insurance up to 100 galleons declared value, and priority Express Broomstick Courier access."
+  },
+  {
+    "question": "Do you sell broomsticks in your branches?",
+    "expected_answer": "I couldn't find that information in our magical handbook."
+  }
+]

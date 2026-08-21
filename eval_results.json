@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "num_questions": 7,
+    "avg_rouge1_f": 0.478,
+    "avg_rougeL_f": 0.416
+  },
+  "results": [
+    {
+      "question": "Can I ship a dragon egg with a regular owl?",
+      "expected_answer": "No, dragon eggs cannot be shipped with standard owls. They must go in a certified fireproof crate via Express Broomstick Courier, and a Fragile Magical Cargo fee applies.",
+      "generated_answer": "No, you may not ship a dragon egg with a regular owl. According to our Shipping Dragon Eggs policy, Standard owls cannot carry dragon eggs due to their Fragile Magical Cargo classification. You must use our Express Broomstick Courier service for shipping dragon eggs.",
+      "retrieved_titles": [
+        "Shipping Dragon Eggs",
+        "Prohibited Items",
+        "Lost Owl Procedure"
+      ],
+      "rouge1_f": 0.472,
+      "rougeL_f": 0.278
+    },
+    {
+      "question": "My parcel arrived three days late, can I get my money back?",
+      "expected_answer": "Yes, a parcel delayed more than 3 business days past its estimated delivery date qualifies for a full refund of shipping costs, as long as you submit the request within 30 days with your tracking number.",
+      "generated_answer": "I'd be happy to help you with your concern. According to our Refund Policy, if a parcel arrives significantly delayed (more than 3 business days past the estimated delivery date), customers are entitled to a full refund of shipping costs. However, I would like to confirm that you have submitted a Lost Owl Report through the support portal as per our procedure for tracking missing parcels.\n\nCould you please check your email and follow the instructions in your Lost Owl Report? If you haven't done so already, please do so as soon as possible and we'll proceed with further assistance.",
+      "retrieved_titles": [
+        "Refund Policy",
+        "Lost Owl Procedure",
+        "Package Tracking"
+      ],
+      "rouge1_f": 0.388,
+      "rougeL_f": 0.317
+    },
+    {
+      "question": "How much does insurance cost and what does it cover?",
+      "expected_answer": "Magical Cargo Insurance costs 2% of the declared item value, with a minimum premium of 3 galleons, and it covers the full replacement value if the item is lost, damaged, or cursed in transit.",
+      "generated_answer": "Our Magical Cargo Insurance costs 2% of the declared item value, with a minimum premium of 3 galleons. It covers the full replacement value of an item if it is lost, damaged, or cursed in transit.",
+      "retrieved_titles": [
+        "Magical Cargo Insurance",
+        "Membership Tiers",
+        "Refund Policy"
+      ],
+      "rouge1_f": 0.914,
+      "rougeL_f": 0.886
+    },
+    {
+      "question": "My delivery owl never showed up, what should I do?",
+      "expected_answer": "You should file a Lost Owl Report through the support portal so a Tracking Falcon can search the owl's last known route; most lost owls are recovered within 24 hours.",
+      "generated_answer": "If your delivery owl failed to arrive within 48 hours of its expected delivery window, please file a Lost Owl Report through the support portal. Our Owlery will dispatch a Tracking Falcon to search the owl's last known route. Most lost owls are recovered within 24 hours. If the owl and parcel cannot be located within 5 business days, standard refund or insurance procedures apply.",
+      "retrieved_titles": [
+        "Lost Owl Procedure",
+        "Shipping Dragon Eggs",
+        "Package Tracking"
+      ],
+      "rouge1_f": 0.557,
+      "rougeL_f": 0.557
+    },
+    {
+      "question": "Can I send a cursed object internationally?",
+      "expected_answer": "Cursed objects cannot be shipped without a Ministry-issued containment permit, and this is a prohibited item without one, regardless of destination.",
+      "generated_answer": "Unfortunately, the answer to that question cannot be found in our magical handbook.",
+      "retrieved_titles": [
+        "Prohibited Items",
+        "Magical Cargo Insurance",
+        "International Wizarding Realm Delivery"
+      ],
+      "rouge1_f": 0.114,
+      "rougeL_f": 0.114
+    },
+    {
+      "question": "What is the highest membership tier and what does it include?",
+      "expected_answer": "The highest tier is Gold Phoenix at 25 galleons per month, which includes 20% off all shipping, free insurance up to 100 galleons declared value, and priority Express Broomstick Courier access.",
+      "generated_answer": "The highest membership tier at Merlin's Magical Mail is the Gold Phoenix, which costs 25 galleons/month.\n\nAs a Gold Phoenix member, you will receive:\n\n* 20% off all shipping\n* Free insurance up to 100 galleons declared value\n* Priority access to Express Broomstick Courier",
+      "retrieved_titles": [
+        "Membership Tiers",
+        "Magical Cargo Insurance",
+        "International Wizarding Realm Delivery"
+      ],
+      "rouge1_f": 0.747,
+      "rougeL_f": 0.667
+    },
+    {
+      "question": "Do you sell broomsticks in your branches?",
+      "expected_answer": "I couldn't find that information in our magical handbook.",
+      "generated_answer": "No, we don't sell broomsticks at our branches. According to our knowledge base, Merlin's Magical Mail offers Broomstick Courier access as a benefit of our membership tiers, but it doesn't include purchasing or selling actual broomsticks themselves. If you're looking for broomsticks, I recommend checking with specialized shops in the wizarding world.",
+      "retrieved_titles": [
+        "Membership Tiers",
+        "Prohibited Items",
+        "Magical Cargo Insurance"
+      ],
+      "rouge1_f": 0.152,
+      "rougeL_f": 0.091
+    }
+  ]
+}

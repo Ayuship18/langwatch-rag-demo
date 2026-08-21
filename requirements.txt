@@ -2,3 +2,7 @@ streamlit
 ollama
 langwatch
 python-dotenv
+faiss-cpu
+sentence-transformers
+numpy
+rouge-score

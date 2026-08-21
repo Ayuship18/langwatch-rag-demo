@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Shipping Dragon Eggs",
+    "text": "Dragon eggs are classified as Fragile Magical Cargo. They must be shipped in a certified fireproof crate lined with dittany-treated straw, and can only be sent via our Express Broomstick Courier service. Standard owls cannot carry dragon eggs. Delivery time for dragon eggs is 1-2 business days within the wizarding realm, and 3-5 business days for international deliveries. An additional Fragile Magical Cargo fee of 15 galleons applies."
+  },
+  {
+    "title": "Refund Policy",
+    "text": "If a parcel arrives damaged, lost, or significantly delayed (more than 3 business days past the estimated delivery date), customers are entitled to a full refund of shipping costs. Refund requests must be submitted within 30 days of the original ship date, along with the tracking number. Refunds are processed within 5-7 business days back to the original payment method. We do not refund the value of the shipped item itself unless Magical Cargo Insurance was purchased."
+  },
+  {
+    "title": "Magical Cargo Insurance",
+    "text": "Magical Cargo Insurance covers the full replacement value of an item if it is lost, damaged, or cursed in transit. Insurance costs 2% of the declared item value, with a minimum premium of 3 galleons. Coverage must be purchased at the time of shipping and cannot be added retroactively. Claims must include photographic evidence (or, for cursed items, a signed statement from a certified Curse-Breaker) and are typically resolved within 10 business days."
+  },
+  {
+    "title": "Lost Owl Procedure",
+    "text": "If a delivery owl fails to arrive within 48 hours of its expected delivery window, customers should file a Lost Owl Report through the support portal. Our Owlery dispatches a Tracking Falcon to search the owl's last known route. Most lost owls are recovered within 24 hours. If the owl and parcel cannot be located within 5 business days, the shipment is treated as lost and standard refund or insurance procedures apply."
+  },
+  {
+    "title": "Prohibited Items",
+    "text": "The following items may not be shipped through Merlin's Magical Mail under any circumstances: unregistered basilisk eggs, unstable potions above Class IV volatility, cursed objects without a Ministry-issued containment permit, and live mandrakes without ear protection included in the crate. Attempting to ship a prohibited item will result in confiscation at the sorting office and a formal notice to the Department of Magical Transportation."
+  },
+  {
+    "title": "International Wizarding Realm Delivery",
+    "text": "International deliveries cross realm boundaries via the Floo Cargo Network and typically take 3-7 business days depending on distance and customs inspection by the destination realm's Ministry. Customers must complete a Cross-Realm Customs Declaration for any parcel valued over 50 galleons. Some realms restrict certain magical creatures or potion ingredients; check the destination realm's import rules before shipping."
+  },
+  {
+    "title": "Package Tracking",
+    "text": "Every shipment receives a unique Rune Tracking Code, which can be entered on our website or scried at any Merlin's Magical Mail branch to see real-time location updates. Tracking updates occur whenever the parcel passes through a sorting owlery. If tracking has not updated in over 24 hours, this does not necessarily mean the parcel is lost, but customers can contact support for a manual status check."
+  },
+  {
+    "title": "Membership Tiers",
+    "text": "Merlin's Magical Mail offers three membership tiers: Bronze Broomstick (free, standard rates), Silver Owl (10 galleons/month, 10% off all shipping and free basic insurance under 20 galleons declared value), and Gold Phoenix (25 galleons/month, 20% off all shipping, free insurance up to 100 galleons declared value, and priority Express Broomstick Courier access). Membership can be upgraded, downgraded, or cancelled at any time from the account portal."
+  }
+]
