@@ -129,10 +129,11 @@ streamlit run app.py
 
 `evaluate.py` runs a fixed set of question/expected-answer pairs
 (`data/eval_questions.json`) through the live pipeline — real retrieval,
-real Ollama generation — and scores each generated answer against the
-expected answer with ROUGE-1 and ROUGE-L. Every call also produces its own
-LangWatch trace, so a low-scoring answer can be inspected span-by-span
-(what was retrieved, what prompt was actually sent) rather than guessed at.
+real Ollama generation (`llama3.2`) — and scores each generated answer
+against the expected answer with ROUGE-1 and ROUGE-L. Every call also
+produces its own LangWatch trace, so a low-scoring answer can be inspected
+span-by-span (what was retrieved, what prompt was actually sent) rather
+than guessed at.
 
 ```bash
 python evaluate.py
@@ -142,6 +143,45 @@ This writes per-question scores plus an overall average to
 `eval_results.json`. The eval set is intentionally small (7 questions) —
 it's meant to demonstrate a measurable evaluation loop, not to be a
 statistically rigorous benchmark.
+
+### Results (actual run, `llama3.2`)
+
+| # | Question | ROUGE-1 F1 | ROUGE-L F1 |
+|---|----------|:---:|:---:|
+| 1 | Can I ship a dragon egg with a regular owl? | 0.472 | 0.278 |
+| 2 | My parcel arrived three days late, can I get my money back? | 0.388 | 0.317 |
+| 3 | How much does insurance cost and what does it cover? | 0.914 | 0.886 |
+| 4 | My delivery owl never showed up, what should I do? | 0.557 | 0.557 |
+| 5 | Can I send a cursed object internationally? | 0.114 | 0.114 |
+| 6 | What is the highest membership tier and what does it include? | 0.747 | 0.667 |
+| 7 | Do you sell broomsticks in your branches? (out-of-scope) | 0.152 | 0.091 |
+| | **Average** | **0.478** | **0.416** |
+
+**What this actually shows, not just the score:**
+
+- Question 3 (insurance cost) scores highest (0.91 ROUGE-1) because the
+  knowledge base article's wording is specific and numeric, and the model
+  largely repeated it back — a good sign that retrieval + grounding are
+  working as intended.
+- Question 2 scores lower not because the answer was wrong, but because
+  the model added an unprompted, made-up follow-up step ("please confirm
+  you've submitted a Lost Owl Report") that isn't part of the refund
+  policy at all — a small hallucination that ROUGE only partially
+  penalizes since the core refund answer was still correct.
+- Question 5 (cursed objects) and question 7 (broomsticks, an
+  intentionally out-of-scope question) both score low, but for different
+  reasons worth calling out honestly: question 5's answer was
+  *substantively correct* but phrased differently from the expected text,
+  which is a known weakness of ROUGE (it rewards word overlap, not
+  meaning). Question 7 is more concerning — the model should have said
+  "I couldn't find that information in our magical handbook" per the
+  system prompt, but instead answered from tangentially related context
+  about courier access instead of admitting it didn't know. That's a real
+  grounding failure worth fixing, not a scoring artifact.
+- Net takeaway: ROUGE is a useful regression signal (did this prompt/model
+  change make things worse?) but a low score doesn't always mean a wrong
+  answer, and a fluent answer isn't always a grounded one - which is
+  exactly why the LangWatch traces exist alongside the numbers.
 
 ## Observability
 
